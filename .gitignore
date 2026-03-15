@@ -1,0 +1,16 @@
+.vscode/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+data/
+artifacts/
+work_dirs/
+results/
+eval/
+
+*.pth
+*.pt
+*.ckpt
+*.log
